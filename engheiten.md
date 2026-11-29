@@ -1,4 +1,4 @@
-Was rechtfertigt „den Menschen“ nochmal dazum
+Was rechtfertigt „den Menschen“ nochmal dazu
 „Tiere“
 1.) zu Wesen beobachtbarer physischer Merkmale,
  und dann 2.) per Narrative durch Verhaltensbeobachtung, in einer
