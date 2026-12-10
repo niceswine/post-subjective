@@ -12,7 +12,7 @@ yes indeed SINCE aristocratic rulers where sought to be
 stopped at least in regards to Nonhuman-Animals and their
 rights.
 
-In: Tschördy, Azadeh und Saline, Jg. 5, Nr. ,
+In: Tschördy, Azadeh und Saline, Jg. 5, Nr. 1,
 Juni 2026, ISSN 2751-6857, Edition Farangis, S. 92-93.
 
 Related work:
