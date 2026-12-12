@@ -8,8 +8,7 @@ Kombination, die alle sonstigen Fragen ausklammern darf/will/soll/muss
 Die Frage von Tierfreiheit hat sich seitens des Menschen schon 
 in den jeweiligen Ansätzen erledigt. 
 
-In: Tschördy, Azadeh und Saline, Jg. 5, Nr. 2,
-Juni 2026, ISSN 2751-6857, Edition Farangis, S. 204.
+In: Tschördy, Azadeh und Saline, Jg. 5, Nr. 2, 2026, ISSN 2751-6857, Edition Farangis, S. 204.
 
 Related work:
 
